@@ -1,0 +1,40 @@
+# Скомпилированные файлы
+*.o
+*.exe
+main
+tests
+tests-coverage
+benchmark
+
+# Coverage файлы
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Временные файлы
+*.swp
+*.swo
+*~
+.DS_Store
+temp_*.txt
+temp_*.bin
+temp_*.dat
+test_*.dat
+test_*.txt
+test_*.bin
+
+# Файлы данных
+*.data
+*.dat
+*.bin
+database.data
+
+# IDE файлы
+.vscode/
+.idea/
+*.code-workspace
+
+# Отчеты
+reports/
+
